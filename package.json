@@ -30,6 +30,6 @@
   "devDependencies": {
     "express": "^3.4.8",
     "mocha": "^1.21.5",
-    "request": "~2.34.0"
+    "request": "~2.88.2"
   }
 }
